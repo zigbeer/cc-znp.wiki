@@ -1,8 +1,8 @@
 ##[[Home]]
 
-**[[1. Overview | Home#Overview]]**  
-**[[2. Installation | Home#Installation]]**  
-**[[3. Usage | Home#Usage]]**  
+**[1. Overview](#Overview)**  
+**[2. Installation](Installation)**  
+**[3. Usage](#Usage)**  
 **4. APIs**  
 - [[.getOid() | Home#API_getOid]]
 - [[.getRid() | Home#API_getRid]]
