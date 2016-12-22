@@ -10,7 +10,7 @@ This project aims to provide an opportunity for those who like to build IoT appl
 
 The following diagram shows the scenario when CC253X operates as a ZNP. In this case, the ZigBee stack is running on CC253X, and the application (app) is running on an external host, i.e. a microcontroller or an application processor. The app can do its job in a resourceful environment and work with ZNP for network transportation.  
 
-![Network Processor Configuration](https://github.com/zigbeer/documents/blob/master/cc-znp/znp.png)
+![Network Processor Configuration](https://raw.githubusercontent.com/zigbeer/documents/master/cc-znp/znp.png)
 
 <a name="Installation"></a>
 ## 3. Installation  
