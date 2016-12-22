@@ -1,5 +1,3 @@
-##[[Home]]
-
 **[[1. Overview | Home#Overview]]**  
 **[[2. ZigBee Network Processor | Home#ZNP]]**  
 **[[3. Installation | Home#Installation]]**  
