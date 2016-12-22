@@ -24,7 +24,7 @@ The following diagram shows the scenario when CC253X operates as a ZNP. In this 
 <a name="Usage"></a>
 ## 4. Usage  
 
-To begin with **cc-znp**, firstly set up the serial port and call [init() API](#API_init) to enable the interface:  
+To begin with **cc-znp**, firstly set up the serial port and call [[init() | 5. APIs and Events#API_init]] to enable the interface:  
 
 ```js
 var znp = require('cc-znp');
